@@ -1,0 +1,9 @@
+apiVersion: ai.trivago.com/v1alpha1
+kind: AIAgent
+metadata:
+  labels:
+    app.kubernetes.io/name: k8s-crd-prac
+    app.kubernetes.io/managed-by: kustomize
+  name: aiagent-sample
+spec:
+  # TODO(user): Add fields here
